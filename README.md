@@ -19,7 +19,7 @@ Here are some ideas to get you started:
 - Computer Engineering undergraduate
 - Former Data Scientist
 
-## 🔭 𝚆𝚑𝚊𝚝 𝙸'𝚖 𝚞𝚙 𝚝𝚘
+## 🔭 What I am up to
 
 ### Currently interested in
 - Algorithmic Trading
